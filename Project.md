@@ -4,5 +4,9 @@
 
 Donors can view projects and can choose the one they wish to donate for. Every project listing shows the number of donors who have donated to that project so far and amount of money still to be raised for that project. Donors can donate to multiple projects.
 
+The potential domain objects for this platform are school, project, and donation. The different users possible are the teacher, volunteer, and donor. 
 
-
+Goals that each user can accomplish:
+A teacher can create a project, become a volunteer and send messages to volunteers.
+A volunteer can create a project, approve a project and send messages to teachers and donors.
+A donor can view projects, donate funds for a project and send messages to volunteers.
