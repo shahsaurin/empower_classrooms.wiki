@@ -10,3 +10,21 @@ Goals that each user can accomplish:
 A teacher can create a project, become a volunteer and send messages to volunteers.
 A volunteer can create a project, approve a project and send messages to teachers and donors.
 A donor can view projects, donate funds for a project and send messages to volunteers.
+
+Relations between users:
+Teachers and donors can send and receive messages from volunteers. (ADD more!!)
+
+Relation of users with domain objects:
+Many teachers can teach in a school. A teacher can create many projects.
+Volunteers can approve many projects. (ADD more!!)
+Donors can view projects. They can make donations to multiple projects.
+
+Relation between domain objects:
+A school can have multiple projects. (ADD more!!)
+Many projects can be a part of the same school. Each project can have multiple donations.
+Multiple donations can be made for a single project. (ADD more!!)
+
+ 
+
+
+
