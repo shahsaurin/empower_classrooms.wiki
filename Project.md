@@ -24,7 +24,4 @@ A school can have multiple projects. (ADD more!!)
 Many projects can be a part of the same school. Each project can have multiple donations.
 Multiple donations can be made for a single project. (ADD more!!)
 
- 
-
-
-
+(SELF - REFERENCE ??)
