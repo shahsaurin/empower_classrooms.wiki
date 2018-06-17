@@ -1,1 +1,1 @@
-Welcome to the db-project wiki!
+'CrowdfundClassroom' is a project aimed at creating a platform to raise funds for public schools through crowdfunding. Teachers can identify the critical resources that they need and can create a project describing how they plan to use the funds that they've wished to raise.
