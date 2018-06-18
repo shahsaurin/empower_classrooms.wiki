@@ -19,17 +19,17 @@ Volunteers:
 Volunteers can approve requests of teachers for their project. They can also request donors to make a donation.
 
 Donors:
-Donors can message volunteers to enquire about ongoing/active projects.    (ADD more!!)
+Donors can message volunteers to inquire about ongoing/active projects.
 
 Relation of users with domain objects:
 Many teachers can teach in a school. A teacher can create many projects.
-Volunteers can approve many projects.                 (ADD more!!)
+Volunteers can approve many projects. They can also request for donations.
 Donors can view projects. They can make donations to multiple projects.
 
 Relation between domain objects:
-A school can have multiple projects.                        (ADD more!!)
-Many projects can be a part of the same school. Each project can have multiple donations.
-Multiple donations can be made for a single project.                     (ADD more!!)
+A school can initiate multiple projects. Also, these projects fetch school the money requried.
+Many projects can be a part of the same school. Each project can have multiple donations. These projects fund the school.
+A donation is required for projects. Multiple donations can be made for a single project.                     
 
 Third Party API:
 The API is made available by [DonorsChoose.org](https://data.donorschoose.org/docs/overview/). It will be used to find schools with active projects using zip code/school name/location. It can also be used to search active projects at a specific school or based on location.
