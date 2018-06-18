@@ -12,22 +12,17 @@ A volunteer can create a project, approve a project and send messages to teacher
 A donor can view projects, donate funds for a project and send messages to volunteers.
 
 Relations between users:
-Teachers: 
-Teachers can send requests to Volunteers to approve their project. Teachers can send message a volunteer.
-
-Volunteers:
-Volunteers can approve requests of teachers for their project. They can also request donors to make a donation.
-
-Donors:
-Donors can message volunteers to inquire about ongoing/active projects.
+Teachers: Teachers can send requests to Volunteers to approve their project. Teachers can send a message to a volunteer.
+Volunteers: Volunteers can approve requests of teachers for their project. They can also request donors to make a donation.
+Donors: Donors can message volunteers to inquire about ongoing/active projects.
 
 Relation of users with domain objects:
 Many teachers can teach in a school. A teacher can create many projects.
-Volunteers can approve many projects. They can also request for donations.
+Volunteers can approve many projects. They can also request donations.
 Donors can view projects. They can make donations to multiple projects.
 
 Relation between domain objects:
-A school can initiate multiple projects. Also, these projects fetch school the money requried.
+A school can initiate multiple projects. Also, these projects fetch school the money required.
 Many projects can be a part of the same school. Each project can have multiple donations. These projects fund the school.
 A donation is required for projects. Multiple donations can be made for a single project.                     
 
