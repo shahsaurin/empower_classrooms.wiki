@@ -12,17 +12,24 @@ A volunteer can create a project, approve a project and send messages to teacher
 A donor can view projects, donate funds for a project and send messages to volunteers.
 
 Relations between users:
-Teachers and donors can send and receive messages from volunteers. (ADD more!!)
+Teachers: 
+Teachers can send requests to Volunteers to approve their project. Teachers can send message a volunteer.
+
+Volunteers:
+Volunteers can approve requests of teachers for their project. They can also request donors to make a donation.
+
+Donors:
+Donors can message volunteers to enquire about ongoing/active projects.    (ADD more!!)
 
 Relation of users with domain objects:
 Many teachers can teach in a school. A teacher can create many projects.
-Volunteers can approve many projects. (ADD more!!)
+Volunteers can approve many projects.                 (ADD more!!)
 Donors can view projects. They can make donations to multiple projects.
 
 Relation between domain objects:
-A school can have multiple projects. (ADD more!!)
+A school can have multiple projects.                        (ADD more!!)
 Many projects can be a part of the same school. Each project can have multiple donations.
-Multiple donations can be made for a single project. (ADD more!!)
+Multiple donations can be made for a single project.                     (ADD more!!)
 
 Third Party API:
-The API is made available by [DonorsChoose.org](https://data.donorschoose.org/docs/overview/). It will be used to find schools with active projects using zip code / school name / location. It can also be used to search active projects at a specific school or based on location.
+The API is made available by [DonorsChoose.org](https://data.donorschoose.org/docs/overview/). It will be used to find schools with active projects using zip code/school name/location. It can also be used to search active projects at a specific school or based on location.
