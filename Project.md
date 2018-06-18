@@ -25,4 +25,4 @@ Many projects can be a part of the same school. Each project can have multiple d
 Multiple donations can be made for a single project. (ADD more!!)
 
 Third Party API:
-The API is made available by [DonorsChoose.org](https://data.donorschoose.org/docs/overview/).
+The API is made available by [DonorsChoose.org](https://data.donorschoose.org/docs/overview/). It will be used to find schools with active projects using zip code / school name / location. It can also be used to search active projects at a specific school or based on location.
