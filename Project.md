@@ -25,3 +25,6 @@ Many projects can be a part of the same school. Each project can have multiple d
 Multiple donations can be made for a single project. (ADD more!!)
 
 (SELF - REFERENCE ??)
+
+
+(WRITE ABOUT API)
