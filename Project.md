@@ -25,4 +25,4 @@ Many projects can be a part of the same school. Each project can have multiple d
 Multiple donations can be made for a single project. (ADD more!!)
 
 Third Party API:
-The API is made available by [www.donorschoose.org](DonorsChoose.org).
+The API is made available by [DonorsChoose.org](https://data.donorschoose.org/docs/overview/).
