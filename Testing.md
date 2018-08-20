@@ -24,3 +24,18 @@ On the application landing page (without logging in), you can search for project
 * A Volunteer can view all the pending/approved projects and send/receive messages from his/her account.
 * A Donor can view all the approved projects and send/receive messages from his/her account.
 
+4) A user views all other users related to the user:
+Each user can see other users when they wish to send messages.
+Teacher: Can see volunteers
+Volunteer: Can see teachers and donors both.
+Donor: Can see volunteers.
+
+5) A user related to a domain object:
+A teacher belongs to a school.
+A teacher creates a project.
+A volunteer approves a project.
+A donor funds a project.
+Teacher/volunteers/donors can view/send/receive messages.
+
+6) A domain object related to another domain object:
+
