@@ -20,27 +20,26 @@ This relationship is implemented in the form of messaging capability. The follow
 On the application landing page (without logging in), you can search for projects available from our third-party API provider: Donorschoose.org. Enter a search query that can be based on city, project name, topic etc. and click on the search icon. A list of projects is displayed.
 
 3) A user views all domain objects related to the user: 
-* A teacher can view/create Projects and send/receive messages from his/her account:
-A teacher (who belongs to a school already existing in the database) can log in into his/her account and start a new project for the school they are a part of by clicking on 'Start New Project'. The projects they create can be viewed as a list in their account dashboard by clicking 'View Created Projects'. A teacher can also send and receive messages and view the received and sent messages.
+* A teacher (who belongs to a school already existing in the database) can log in into his/her account and start a new project for the school they are a part of by clicking on 'Start New Project'. The projects they create can be viewed as a list from their account dashboard by clicking 'View Created Projects' tab. A teacher can also send and receive messages to/from volunteer and can view the received and sent messages.
 
-* A Volunteer can view all the pending/approved projects and send/receive messages from his/her account:
-A volunteer can see all the pending projects that need approval in the list of 'Pending Projects'. After he/she approves them, they appear in the list of 'Approved projects'.
-* A Donor can view all the approved projects and send/receive messages from his/her account.
+* A volunteer can see all the pending projects that need approval in the list of 'Pending Projects' and can click on the approve button for the project he/she wishes to approve. After the approval, the project appears in the list of 'Approved projects'. A volunteer can send/receive messages to/from teachers and donors and can view them.
+
+* A Donor can view all the approved projects available as a list and can send/receive messages to/from volunteers.
 
 4) A user views all other users related to the user:
-Each user can see other users when they wish to send messages.
+Each user can see other users when they wish to send messages (by clicking on 'Contact a teacher', 'Contact a volunteer' or 'Contact a donor' as applicable by user type)
 Teacher: Can see volunteers
 Volunteer: Can see teachers and donors both.
 Donor: Can see volunteers.
 
 5) A user related to a domain object:
-A teacher belongs to a school.
-A teacher creates a project.
-A volunteer approves a project.
-A donor funds a project.
-Teacher/volunteers/donors can view/send/receive messages.
+* A teacher belongs to a school: A school can have many teachers. The list of schools and teachers can be viewed by the admin.
+* A teacher creates a project: Once a teacher logs in, he/she can start a new project by clicking on the 'Start New Project' tab.
+* A volunteer approves a project: A volunteer has access to a list of pending projects as well as approved projects from his account home. The volunteer can simply go to the list of pending projects and can approve the projects that he/she wants to. Those projects will then appear in the list of approved projects.
+* A donor funds a project: The donor sees a list of approved projects in the 'Available Projects' tab in his/her account home. They can then choose to donate an amount to the project of their choice.
+* Teacher/volunteers/donors can view/send/receive messages: All types of users (except admin) can send and receive messages from other types (as applicable) of users.
 
 6) A domain object related to another domain object:
-A school can have many projects.
+Many projects can be initiated for the same school. This can be done by any teacher belonging to that specific school.
 
 7) An 'admin' user can CRUD any type of user and domain object.
