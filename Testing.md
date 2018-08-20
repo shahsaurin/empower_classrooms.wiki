@@ -66,3 +66,8 @@ Messages sending exists between the following pairs: Teacher<-->Volunteer, Donor
 2) If a volunteer (bob) logs in, he can see the list of projects that are pending and list of projects that are approved by clicking on the 'View pending projects' and 'View approved projects' tabs from the left.
 3) If a donor (charlie) logs in, he can see a list of approved projects by clicking on 'Available Projects' tab from the left.
 4) Teachers, volunteers and donors can all see messages that they have received by clicking on 'Received Messages' tab or sent messages by clicking 'Sent Messages' tab from the left.
+
+### Use case 4: User views all other users related to the user
+1) A teacher who has logged in can click on 'Contact a Volunteer' where a list of volunteers is displayed who can be contacted.
+2) A volunteer who has logged in can click on 'Contact a Teacher' and 'Contact a Donor' where a list of teachers and donors is displayed who can be contacted.
+3) A donor who has logged in can click on 'Contact a Volunteer' where a list of volunteers is displayed who can be contacted.
