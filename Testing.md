@@ -38,4 +38,6 @@ A donor funds a project.
 Teacher/volunteers/donors can view/send/receive messages.
 
 6) A domain object related to another domain object:
+A school can have many projects.
 
+7) An 'admin' user can CRUD any type of user and domain object.
