@@ -1,3 +1,7 @@
+## NOTE:
+The database and server are hosted on Heroku and not AWS due to some issues. Initially the app data may take time to load. Please monitor your 'Networks' tab from browser developer tools and wait for any pending request to be completed. Otherwise the app may appear as broken even if it is not actually!
+
+
 The application has 4 types of users: Teacher, Volunteer, Donor, and Admin.
 
 The following types of users have already been created with the username/password pairs as follows:
@@ -46,7 +50,8 @@ Many projects can be initiated for the same school. This can be done by any teac
 
 ## **USE CASES**
 
-### Use case 1:
+### Use case 1: Test User-User relation
 Messages sending exists between the following pairs: Teacher<-->Volunteer, Donor<-->Volunteer.
 1. Teacher/Donor logs into their account.
-2.  
+2. From the left tabs section, click on 'Contact a Teacher', 'Contact a Volunteer' or 'Contact a Donor' (based on the currently logged in user).
+3. 
