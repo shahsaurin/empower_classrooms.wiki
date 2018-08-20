@@ -43,3 +43,10 @@ Donor: Can see volunteers.
 Many projects can be initiated for the same school. This can be done by any teacher belonging to that specific school.
 
 7) An 'admin' user can CRUD any type of user and domain object.
+
+## **USE CASES**
+
+### Use case 1:
+Messages sending exists between the following pairs: Teacher<-->Volunteer, Donor<-->Volunteer.
+1. Teacher/Donor logs into their account.
+2.  
