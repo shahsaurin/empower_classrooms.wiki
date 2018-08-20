@@ -71,3 +71,8 @@ Messages sending exists between the following pairs: Teacher<-->Volunteer, Donor
 1) A teacher who has logged in can click on 'Contact a Volunteer' where a list of volunteers is displayed who can be contacted.
 2) A volunteer who has logged in can click on 'Contact a Teacher' and 'Contact a Donor' where a list of teachers and donors is displayed who can be contacted.
 3) A donor who has logged in can click on 'Contact a Volunteer' where a list of volunteers is displayed who can be contacted.
+
+### Use case 5: Test a user related to a domain object
+1) A teacher can create a 'project' by clicking on 'Start New Project' tab from the left of account home.
+2) A volunteer can 'approve' a project by going to the list of 'Pending Projects' and then clicking on 'Approve' on the ones that he/she wants to approve.
+3) A donor can 'fund' a project by clicking on 'Available Projects' tab from the left of Donor account and then entering the amount and clicking on 'Donate' on the ones that he/she wants to fund.
