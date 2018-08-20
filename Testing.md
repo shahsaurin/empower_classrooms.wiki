@@ -55,4 +55,14 @@ Many projects can be initiated for the same school. This can be done by any teac
 Messages sending exists between the following pairs: Teacher<-->Volunteer, Donor<-->Volunteer.
 1. Teacher/Donor logs into their account.
 2. From the left tabs section, click on 'Contact a Teacher', 'Contact a Volunteer' or 'Contact a Donor' (based on the currently logged in user).
-3. 
+3. Type a message to the user of your choice and click on 'Send'.
+4. The message now appears in the 'Sent Messages' of currently logged-in user and 'Received Messages' of actual user to whom it was sent.
+
+### Use case 2: Search for domain object using search
+1) On the homepage of the application, type in the search box any location, topic, zip for the project (Example: Boston, computers, 02215, etc). Click on the search icon. The results will display.
+
+### Use case 3: User views all related domain objects
+1) If a teacher (alice) logs in, she can see the list of projects that she has created by clicking on 'View created projects' tab from the left.
+2) If a volunteer (bob) logs in, he can see the list of projects that are pending and list of projects that are approved by clicking on the 'View pending projects' and 'View approved projects' tabs from the left.
+3) If a donor (charlie) logs in, he can see a list of approved projects by clicking on 'Available Projects' tab from the left.
+4) Teachers, volunteers and donors can all see messages that they have received by clicking on 'Received Messages' tab or sent messages by clicking 'Sent Messages' tab from the left.
