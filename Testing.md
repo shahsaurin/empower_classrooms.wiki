@@ -22,7 +22,9 @@ On the application landing page (without logging in), you can search for project
 3) A user views all domain objects related to the user: 
 * A teacher can view/create Projects and send/receive messages from his/her account:
 A teacher (who belongs to a school already existing in the database) can log in into his/her account and start a new project for the school they are a part of by clicking on 'Start New Project'. The projects they create can be viewed as a list in their account dashboard by clicking 'View Created Projects'. A teacher can also send and receive messages and view the received and sent messages.
-* A Volunteer can view all the pending/approved projects and send/receive messages from his/her account 
+
+* A Volunteer can view all the pending/approved projects and send/receive messages from his/her account:
+A volunteer can see all the pending projects that need approval in the list of 'Pending Projects'. After he/she approves them, they appear in the list of 'Approved projects'.
 * A Donor can view all the approved projects and send/receive messages from his/her account.
 
 4) A user views all other users related to the user:
