@@ -1,7 +1,8 @@
-## NOTE:
+### NOTE:
 The database and server are hosted on Heroku and not AWS due to some issues. Initially the app data may take time to load. Please monitor your 'Networks' tab from browser developer tools and wait for any pending request to be completed. Otherwise the app may appear as broken even if it is not actually!
 
 
+### Introduction:
 The application has 4 types of users: Teacher, Volunteer, Donor, and Admin.
 
 The following types of users have already been created with the username/password pairs as follows:
